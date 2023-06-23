@@ -2,7 +2,7 @@
 
 ## 1. 环境变量的设置
 环境变量有两种：全局变量和局部变量。
-全局变量针对当前shell和生成的子shell均生效，对父shell不生效；
+全局变量针对当前shell和生成的子shell均生效，对父shell不生效
 局部变量只针对当前shell生效。
 
 cshell中，setenv 用于设置全局变量， set 用于设置局部变量。
@@ -42,7 +42,7 @@ alias mkd 'mkdir -p \!:1 ; cd \!:1'
 alias cd 'cd \!* ; l -C'  # cd 改变目录时可同步列出当前目录下的文件
 ```
 
-## 5. shell的初始化配置
+## 4. shell的初始化配置
 这里收集了常用的shell配置，使得在shell的操作能够更加便捷。
 ```csh
 set prompt="[`date '+%H:%M'`] @%m: %~ > "   # 自定义prompt的格式，显示当前时间，路径等，也可自定义颜色
